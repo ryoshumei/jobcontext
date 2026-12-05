@@ -1,0 +1,193 @@
+{
+  "about": "The English text fragments of the jobContext sample, written from scratch for it: no line is taken from a real posting. Same shape as ja.json. Licence: CC BY 4.0.",
+  "families": {
+    "software": {
+      "titles": {
+        "junior": ["Software Engineer", { "t": "Software Engineer, Online Shop", "for": ["ec"] }],
+        "mid": ["Backend Engineer", "Software Engineer (Backend)", { "t": "Game Server Engineer", "for": ["game"] }, { "t": "Software Engineer, Client Projects", "for": ["ses"] }, { "t": "Backend Engineer, Bookings", "for": ["booking"] }],
+        "senior": ["Senior Backend Engineer", "Senior Software Engineer", { "t": "Senior Game Server Engineer", "for": ["game"] }, { "t": "Senior Technology Consultant", "for": ["consulting"] }, { "t": "Senior Backend Engineer, Invoices", "for": ["fintech"] }, { "t": "Senior Backend Engineer, Payments", "for": ["booking"] }, { "t": "Senior Software Engineer, Learning Platform", "for": ["learning"] }],
+        "intern": ["Software Engineering Intern"]
+      },
+      "summary": [
+        "You will design, build and look after software that people rely on every working day.",
+        "You will own features from the first design notes to the release and the fixes after it.",
+        { "t": "You will join the team that builds and runs the back end of our service.", "for": ["saas", "game", "ec", "learning"] },
+        { "t": "For three to six months you will work on real features next to our engineers.", "lv": ["intern"] },
+        { "t": "You will set the technical direction for a team of four to six engineers.", "lv": ["senior"] }
+      ],
+      "duties": [
+        "Design, build, test and release new features",
+        "Find slow or duplicated code and make it simpler",
+        "Review code and talk through design choices with the team",
+        "Look into incidents and add checks so they do not come back",
+        { "t": "Build game servers that stay up when an in-game event brings in a flood of players", "for": ["game"] },
+        { "t": "Rework the ranking and item reward systems", "for": ["game"] },
+        { "t": "Build the APIs that join bookings, payments and customer notes together", "for": ["booking"] },
+        { "t": "Build the pipeline that turns scanned invoices into entries in accounting software", "for": ["fintech"] },
+        { "t": "Improve the internal tools that connect orders, stock and deliveries", "for": ["ec"] },
+        { "t": "Map how a client works today and design the new workflow around the system they choose", "for": ["consulting"] },
+        { "t": "Build the service that suggests a learner's next course from what they have watched", "for": ["learning"] },
+        { "t": "Work with the client's IT team to change and extend their existing systems", "for": ["ses"] },
+        { "t": "Mentor engineers and lead design reviews", "lv": ["senior"] }
+      ],
+      "skills": [
+        "You can write production code in at least one of Java, Go, Python or TypeScript",
+        "You are comfortable reading and writing SQL"
+      ],
+      "asks": ["Experience running a web service in production"],
+      "years": ["At least {years_en} of building web services professionally", "{years_en} or more of backend development in a team"],
+      "open": [],
+      "wants": ["Experience with AWS or Google Cloud", "Contributions to open-source projects", { "t": "Some knowledge of Japanese accounting rules", "for": ["fintech"] }, { "t": "You have shipped a mobile game", "for": ["game"] }]
+    },
+    "it_support": {
+      "titles": { "mid": ["IT Infrastructure Engineer", "Corporate IT Engineer"] },
+      "summary": ["You will keep the laptops, networks and business systems of our staff running smoothly."],
+      "duties": [
+        "Answer questions from staff and set up laptops and phones",
+        "Monitor network devices and servers and take the first response when something breaks",
+        "Manage accounts and make sure access ends on the day people leave",
+        "Help teams choose and roll out the cloud tools they use every day"
+      ],
+      "skills": ["You know networks, Windows and macOS well enough to fix everyday problems on your own"],
+      "asks": ["Experience looking after the IT of an office"],
+      "years": ["At least {years_en} in an IT support or infrastructure role"],
+      "open": [],
+      "wants": ["Experience managing devices with an MDM tool", "A certification such as CCNA"]
+    },
+    "marketing": {
+      "titles": {
+        "mid": ["Marketing Manager", { "t": "User Acquisition Manager", "for": ["game"] }, { "t": "Overseas Marketing Specialist", "for": ["electronics"] }, { "t": "Marketing and Sales Coordinator", "for": ["hotel"] }],
+        "senior": ["Senior Marketing Manager", { "t": "Senior Game Marketing Manager", "for": ["game"] }, { "t": "Senior Marketing Strategy Consultant", "for": ["consulting"] }]
+      },
+      "summary": ["You will plan how we reach the people who need what we make, try the ideas out and keep what works."],
+      "duties": [
+        "Plan and run paid campaigns and measure what they bring in",
+        "Work with designers and writers on landing pages and ads",
+        "Report results every week and propose the next steps",
+        { "t": "Run user acquisition campaigns for new titles in North America and Europe", "for": ["game"] },
+        { "t": "Prepare product materials for buyers at manufacturers in Europe and Asia", "for": ["electronics"] },
+        { "t": "Plan room packages for guests from overseas and promote them on booking sites", "for": ["hotel"] },
+        { "t": "Help clients decide which markets and channels deserve their budget", "for": ["consulting"] },
+        { "t": "Own the marketing budget and the plan for the year", "lv": ["senior"] }
+      ],
+      "skills": ["You are at home with spreadsheets and can tell a clear story with numbers"],
+      "asks": ["Experience running campaigns with a budget of your own"],
+      "years": ["At least {years_en} in marketing, with a budget of your own", "{years_en} or more of running digital campaigns"],
+      "open": [],
+      "wants": [{ "t": "Experience with app store optimisation", "for": ["game"] }, "You have worked with agencies in more than one country", "You can read and write a third language"]
+    },
+    "sales": {
+      "titles": { "senior": ["Senior Account Executive", { "t": "Senior Business Development Manager", "for": ["consulting"] }] },
+      "summary": ["You will open conversations with new clients and stay with them after the contract is signed."],
+      "duties": [
+        "Meet decision makers at client companies and learn what they need",
+        "Prepare proposals and estimates with the delivery team",
+        "Keep the pipeline up to date and forecast the quarter"
+      ],
+      "skills": ["You can explain a complex service in plain words"],
+      "asks": ["Experience selling to large companies"],
+      "years": ["At least {years_en} in B2B sales", "{years_en} or more of selling services to large companies"],
+      "open": [],
+      "wants": ["A network in the manufacturing or retail sector"]
+    },
+    "retail": {
+      "titles": { "junior": ["Front Desk Staff", "Guest Service Agent"] },
+      "summary": ["You will welcome guests, check them in and help them enjoy their stay in the city."],
+      "duties": [
+        "Check guests in and out and take payments",
+        "Answer questions about the city, transport and places to eat",
+        "Reply to guest emails and messages from booking sites",
+        "Work with housekeeping so rooms are ready on time"
+      ],
+      "skills": ["You enjoy meeting people from many countries", "You can work early, late and weekend shifts"],
+      "asks": ["Experience in a hotel or another customer-facing job"],
+      "years": ["At least {years_en} in a hotel or another customer-facing job"],
+      "open": [],
+      "wants": ["A third language besides English and Japanese"]
+    }
+  },
+  "common": {
+    "headings": { "about": "About the role", "duties": "What you will do", "musts": "Requirements", "wants": "Nice to have", "pay": "Salary", "place": "Location", "hours": "Working hours", "employment": "Employment type", "holidays": "Holidays and leave", "benefits": "Benefits", "process": "Hiring process" },
+    "engagement": {
+      "in_house": ["You will work on our own product; we do not take on client projects.", "Everything you build is for our own service."],
+      "in_house_it": ["You will look after our own systems and the people who use them."],
+      "client_site": ["You will usually work at our clients' offices, as part of their project teams."],
+      "client_project": ["You will build systems that we deliver to our clients under contract."]
+    },
+    "student": ["You are a student at a university or graduate school and can work three days a week"],
+    "language": {
+      "ja": {
+        "native": "Native-level Japanese",
+        "business": "Business-level Japanese (around JLPT N2 or above)",
+        "conv": "Conversational Japanese",
+        "none": "Japanese is not required; the team works in English",
+        "either": "You can work in either Japanese or English"
+      },
+      "en": {
+        "native": "Native or near-native English",
+        "business": "Business-level English",
+        "conv": "Conversational English",
+        "none": "English is not required"
+      }
+    },
+    "visa": "We sponsor the work visa and pay the filing costs",
+    "authreq": "You already have the right to work in Japan; we cannot sponsor a visa for this role",
+    "employment": {
+      "regular": ["Permanent, full-time", "Full-time, permanent (three-month probation)"],
+      "contract": ["Fixed-term contract, renewable"],
+      "intern": ["Paid internship"]
+    },
+    "pay": {
+      "note": ["Pay is set within this range according to your experience.", "Salary reviews every April; a bonus twice a year depending on company results."],
+      "none": "We set the salary after hearing about your experience and skills.",
+      "fixed": {
+        "month": "The monthly salary includes fixed overtime pay for {hours_en} a month (JPY {amount}); any time beyond that is paid on top.",
+        "year": "The salary includes fixed overtime pay for {hours_en} a month (JPY {amount} a month); any time beyond that is paid on top.",
+        "zero": "There is no fixed overtime allowance: every hour of overtime is paid separately."
+      }
+    },
+    "overtime": {
+      "hours": ["Overtime averages about {hours_en} a month."],
+      "company": ["Across the company, overtime averaged {hours_en} a month in the year to March 2026."],
+      "zero": ["There is no overtime in this role."]
+    },
+    "remote": {
+      "full": ["This is a fully remote role; you can live anywhere in Japan.", "You will work from home; the team meets in person a few times a year."],
+      "hybrid": ["We are in the office {days_en} a week and work from home on the other days."],
+      "onsite": ["This role is office-based every day; working from home is not possible."]
+    },
+    "place": {
+      "office": "{label}, {city}, {pref}",
+      "station": "{minutes} minutes' walk from the nearest station",
+      "remote": "Remote, from anywhere in Japan"
+    },
+    "hours": {
+      "flex": ["Flexible hours with core time from 11:00 to 15:00", "Flexible hours with no core time; most of the team starts around 10:00"],
+      "office": ["9:30 to 18:00 with a one-hour break"],
+      "hotel": ["Shifts: 7:00 to 16:00, 13:00 to 22:00, or nights from 21:00 to 8:00"],
+      "intern": ["Three days a week, about six hours a day; we plan around your classes"]
+    },
+    "holidays": {
+      "office": ["Weekends and national holidays off: {days} days off a year."],
+      "shift": ["Shift work with eight or nine days off a month ({days} days a year)."]
+    },
+    "leave": ["Paid leave from your first month: 10 days in the first year.", "Leave for weddings, funerals, childcare and caring for family."],
+    "benefits": [
+      { "t": "Your commute is paid in full up to JPY {commute} a month", "when": ["commute"] },
+      { "t": "Health insurance, pension and employment insurance from your first day", "when": ["regular"] },
+      { "t": "JPY {books_yen} a year for books, courses and conference tickets", "when": ["office"] },
+      { "t": "A laptop of your choice and a second monitor for working at home", "when": ["it"] },
+      { "t": "Japanese lessons twice a week during working hours", "when": ["it", "office"] },
+      { "t": "Help with moving to Japan: flights for you and your family and a furnished flat for the first month", "when": ["visa"] },
+      { "t": "Five days of paid sick leave a year on top of annual leave", "when": ["regular"] },
+      { "t": "Staff rates at all of our hotels", "when": ["hotel"] },
+      { "t": "Uniforms provided and cleaned by the hotel", "when": ["hotel"] },
+      { "t": "Lunch on us on the days you come to the office", "when": ["wfh"] }
+    ],
+    "process": {
+      "regular": ["Résumé review → two interviews, one of them technical → offer", "Application → a call with the hiring manager → a short exercise and a final interview → offer"],
+      "hotel": ["Application → one interview at the hotel → offer"],
+      "intern": ["Application → an online interview → a decision within a week"]
+    }
+  }
+}

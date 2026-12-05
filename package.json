@@ -1,0 +1,18 @@
+{
+  "name": "jobcontext-repository",
+  "private": true,
+  "description": "The scripts of this repository: install the server's packages, run the tests, check the fictional sample data against their generator, build the sample database, smoke-test the server on the sample, and scan the tree for what must not be published. The server itself is in mcp/.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "setup": "npm ci --prefix mcp",
+    "test": "node --test",
+    "sample:check": "node sample/generate.mjs --check",
+    "sample": "node sample/build.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "scan": "node scripts/scan.mjs"
+  }
+}

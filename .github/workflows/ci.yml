@@ -1,0 +1,44 @@
+# The checks of every push and pull request, on each line of Node the server supports: the leak scan, the tests, the sample data against
+# their generator, the build of the sample database and a smoke test of the server on the sample. The job may only read the repository and gets
+# no secret.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['24', '26']
+    steps:
+      # actions/checkout v7.0.1, pinned by its commit (looked up on 2026-12-01)
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      # actions/setup-node v7.1.0, pinned by its commit (looked up on 2026-12-01)
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: ${{ matrix.node }}
+      # first: the tests and the smoke test need the server's packages (without them the smoke test stops with exit code 2)
+      - name: Install the server's packages
+        run: npm run setup
+      # the scan leaves out what .gitignore ignores (the packages just installed, the sample database)
+      - name: Leak scan
+        run: npm run scan
+      - name: Tests
+        run: npm test
+      - name: The sample data are what their generator writes, byte for byte
+        run: npm run sample:check
+      - name: Build the sample database
+        run: npm run sample
+      - name: Smoke test of the server on the sample
+        run: npm run smoke

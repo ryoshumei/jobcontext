@@ -1,0 +1,48 @@
+jobContext
+Copyright (c) 2026 ryoshumei
+
+This repository holds the MCP server of jobContext, the builders of the file
+it serves, and a sample data set that is fictional.
+
+
+Licences
+
+- The code is licensed under the Apache License, Version 2.0 (see LICENSE).
+- The sample data and the documents are licensed under the Creative Commons
+  Attribution 4.0 International licence, CC BY 4.0 (see LICENSE-CC-BY-4.0).
+  The sample data are sample/data/, sample/companies.json and
+  sample/fragments/; credit them as "jobContext sample data (fictional)".
+  The documents are the Markdown files (*.md), the sample's README among
+  them. The code in sample/ is under the Apache License, as all code is.
+
+
+Run-time dependencies
+
+npm installs these packages from mcp/package-lock.json when the server is
+set up. They are not part of this repository and are not bundled with it.
+Each is under its own licence, as its package states:
+
+- @modelcontextprotocol/server 2.3.1 (Apache-2.0)
+- @modelcontextprotocol/core 2.3.1 (Apache-2.0)
+- zod 4.6.5 (MIT)
+
+The two packages of the MCP SDK come from
+https://github.com/modelcontextprotocol/typescript-sdk, and zod from
+https://github.com/colinhacks/zod. For the tests, npm also installs the
+client of the MCP SDK and the packages it needs, each under its own licence.
+
+
+Data credits
+
+When its database holds data from gBizINFO (Ministry of Economy, Trade and
+Industry) or from しょくばらぼ (Ministry of Health, Labour and Welfare), the
+server shows them with the credit line that their terms of use ask for,
+word for word, wherever it shows a value that comes from them:
+
+  出典：「Gビズインフォ」（経済産業省）（https://info.gbiz.go.jp/）を加工して作成
+  出典：職場情報総合サイト（しょくばらぼ）（https://shokuba.mhlw.go.jp）を加工して作成
+
+The sample data hold none of their data: every company, figure and posting
+in them is invented. A database built from the sample is marked as
+fictional, and for such a database the server shows neither line and links
+to neither source.

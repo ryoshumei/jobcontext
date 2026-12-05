@@ -1,0 +1,4 @@
+# What the commands of this repository make: the server's packages (npm run setup) and the sample database (npm run sample writes it into sample/out/).
+# The leak scan (scripts/scan.mjs) leaves out exactly what this file ignores: a line added here is added there too.
+node_modules/
+sample/out/

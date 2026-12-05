@@ -1,0 +1,22 @@
+{
+  "name": "jobcontext",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "MCP server of jobContext: search (by keyword or by meaning), filter and read job postings of large companies in Japan, find similar postings, look up company facts and read a usage guide (stdio, or HTTP; read-only, over one SQLite file of the postings)",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.3.1",
+    "zod": "4.6.5"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.3.1"
+  }
+}
